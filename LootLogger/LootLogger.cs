@@ -1,10 +1,6 @@
 using BepInEx;
 using HarmonyLib;
 using LootLogger.Helpers;
-using System.Collections.Generic;
-using System.Text;
-using TeamCherry.SharedUtils;
-using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace LootLogger;
